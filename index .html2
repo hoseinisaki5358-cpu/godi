@@ -1,0 +1,42 @@
+school-system/
+│
+├── index.html          // صفحه ورود (معلم و دانش‌آموز)
+├── teacher.html        // داشبورد معلم
+├── student.html        // داشبورد دانش‌آموز
+├── add-student.html    // افزودن دانش‌آموز
+├── edit-grade.html     // ویرایش نمرات
+├── report.html         // کارنامه دانش‌آموز
+├── about.html          // درباره مدرسه
+├── contact.html        // تماس با مدرسه
+│
+├── css/
+│   ├── style.css
+│   ├── login.css
+│   ├── teacher.css
+│   ├── student.css
+│   ├── report.css
+│   └── responsive.css
+│
+├── js/
+│   ├── login.js
+│   ├── teacher.js
+│   ├── student.js
+│   ├── grades.js
+│   ├── report.js
+│   └── utils.js
+│
+├── data/
+│   ├── users.json
+│   ├── grades.json
+│   └── settings.json
+│
+├── images/
+│   ├── logo.png
+│   ├── teacher.png
+│   ├── student.png
+│   └── background.jpg
+│
+├── fonts/
+│   └── Vazirmatn-Regular.ttf
+│
+└── README.md
